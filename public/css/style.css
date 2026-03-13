@@ -1,0 +1,73 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+.phone-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.phone-row {
+    display: block;
+    padding: 10px;
+    background: #f0f0f0;
+    text-decoration: none;
+    color: #333;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+}
+
+.phone-row:hover:not(.disabled) {
+    background: #e0e0e0;
+    cursor: pointer;
+}
+
+.phone-row.disabled {
+    opacity: 0.5;
+    pointer-events: none;
+    cursor: default;
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+input, button {
+    padding: 10px;
+    font-size: 16px;
+}
+
+button {
+    background: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+.cancel-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #f44336;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    text-align: center;
+}

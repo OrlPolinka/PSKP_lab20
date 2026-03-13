@@ -1,0 +1,16 @@
+<h1>Изменить запись</h1>
+
+<div class="phone-list">
+    {{> PhoneRow phones=phones disabled=true}}
+</div>
+
+<form action="/Update" method="POST">
+    <input type="hidden" name="id" value="{{selected.id}}">
+    <input type="text" name="surname" value="{{selected.surname}}" required>
+    <input type="text" name="name" value="{{selected.name}}" required>
+    <input type="text" name="phone" value="{{selected.phone}}" required>
+    <button type="submit">Изменить</button>
+    <button type="button" id="deleteBtn" onclick="deleteContact({{selected.id}})">Удалить</button>
+</form>
+
+{{{cancelButton}}}

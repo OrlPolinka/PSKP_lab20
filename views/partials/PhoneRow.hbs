@@ -1,0 +1,7 @@
+{{#each phones}}
+    <a href="/Update?id={{this.id}}" 
+       class="phone-row {{#if disabled}}disabled{{/if}}"
+       {{#if disabled}} onclick="return false;" {{/if}}>
+        {{this.surname}} {{this.name}} - {{this.phone}}
+    </a>
+{{/each}}

@@ -1,0 +1,14 @@
+<h1>Добавить запись</h1>
+
+<div class="phone-list">
+    {{> PhoneRow phones=phones disabled=true}}
+</div>
+
+<form action="/Add" method="POST">
+    <input type="text" name="surname" placeholder="Фамилия" required>
+    <input type="text" name="name" placeholder="Имя" required>
+    <input type="text" name="phone" placeholder="Телефон" required>
+    <button type="submit">Добавить</button>
+</form>
+
+{{{cancelButton}}}

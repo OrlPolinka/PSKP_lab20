@@ -1,0 +1,9 @@
+<h1>Телефонный справочник</h1>
+
+<div class="phone-list">
+    {{> PhoneRow phones=phones disabled=false}}
+</div>
+
+<form action="/Add" method="GET">
+    <button type="submit">Добавить</button>
+</form>
